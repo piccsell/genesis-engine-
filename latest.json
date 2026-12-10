@@ -1,0 +1,7 @@
+{
+  "version": "0.16.2",
+  "zip": "GenesisEngine-0.16.2-win64.zip",
+  "size": 4719298,
+  "sha256": "2fe8ccdc257f8d2fc426e4199571ab95e132f26f736e19ce52ab403fedead218",
+  "notes": "Genesis Engine 0.16.2 - December 2026\n  - NIAGARA IN THE VIEWPORT: a Niagara system can be placed in the level as an actor. Drag a .gniagara from the Content Browser (Content/FX) into the viewport; it plays live in the editor, follows the actor when you move it, restarts after a one-shot finishes, and plays in Play too. Details > Niagara: System (step through the 10 built-in systems and your Content/FX files), Auto Activate, Open in Niagara editor. A ring marks the actor in the viewport. The properties save with the level.\n  - The Third Person map now has all 10 built-in Niagara systems standing in a row on open ground (NS_Fire ... NS_Dust_Storm), playing in the viewport."
+}
